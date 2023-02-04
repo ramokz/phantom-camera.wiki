@@ -2,7 +2,7 @@
 # Overview
 > Inherits: Node2D
 
-Is used in 2D scenes and allows for following any node that is inherited from `Node2D`.
+Shorten to `pcam_2D`, is used in 2D scenes and allows for following any node that is inherited from `Node2D`.
 
 ⚠️ A scene must contain a [`pcam_host`](https://github.com/ramokz/phantom-camera/wiki/PhantomCameraHost) for the `pcam_2D` node to work.
 
