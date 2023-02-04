@@ -25,4 +25,4 @@ For all intents and purposes, it's a set and forget node once it's a child of a 
 | **PhantomCameraHost** (`pcam_host`) |
 |-------------------------------------|
 | ![Wiki-Host](https://user-images.githubusercontent.com/5159399/216776259-3822e770-bd10-4699-8089-567158a31097.png) |
-| Read Documentation (Link TBA) |
+| [Read Documentation](https://github.com/ramokz/phantom-camera/wiki/PhantomCameraHost) |
