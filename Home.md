@@ -5,7 +5,7 @@
 
 # Usage Overview
 
-## PhantomCamera (`pcam`)
+## PhantomCamera
 Is the primary node type for this plugin and the one that needs to be actively used.
 
 Its purpose is to contain the positional and rotational data that should be applied to a scene's `Camera2D`/`Camera3D`. Because multiple of these can exist in a given scene, it doesn't communicate directly to a `Camera2D`/`Camera3D`. Instead, it sends signals to the scene's `pcam_host`. The `pcam_host` then determines which pcam should be followed and relays that to the `Camera2D`/`Camera3D`.
@@ -16,7 +16,7 @@ Its purpose is to contain the positional and rotational data that should be appl
 | [Read Documentation](https://github.com/ramokz/phantom-camera/wiki/PhantomCamera2D)  | [Read Documentation](https://github.com/ramokz/phantom-camera/wiki/PhantomCamera3D) |
 
 
-## PhantomCameraHost (`pcam_host`)
+## PhantomCameraHost
 Manages a scene's `pcams` and `Camera2D`/`Camera3D`. The node decides which `pcam` the `Camera2D`/`Camera3D` should be attached to.
 For all intents and purposes, it's a set and forget node once it's a child of a `Camera2D`/`Camera3D`.
 
