@@ -2,7 +2,7 @@
 # Overview
 > Inherits: Node3D
 
-Is used in 3D scenes and allows for following any node that is inherited from `Node3D`.
+Is used in 3D scenes and allows for following and/or looking at any node that is inherited from `Node3D`.
 
 ### Example Scene
 Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
@@ -42,27 +42,48 @@ Disables any follow logic. This is to prevent any unintended behaviour after ass
 
 #### Glued Follow
 Mimics the positional movement of the target.
-##### Parameters
 
-_Dampening_
+##### Dampening
 > Type: Bool
+
 > Default: false
 
-Dampening Value
+When enabled, makes the `pacm_3D`'s follow movement feel heavier and provides a more smooth follow behaviour.
+
+##### Dampening Value
 > Type: Float
+
 > Default: 10.0
+
 Determines the damping value. Lower value leads to slower/heavier camera movement.
 
 #### Simple Follow
 
-#### Framed Follow
-
-### Follow Target Offset
+##### Follow Target Offset
 > Type: Vector3
 
 > Default: Vector3(0, 0, 1)
 
-Sets the offset from the follow target. Use to it to position the pcam node relative to its target.
+Sets the offset from the follow target. Use to it to position the pcam node relative to its target. ⚠️ **Note** the 1 in the z value is to prevent. Attempting to set it to 0 will automatically set the z value to 0.001.  
+
+##### Dampening
+> Type: Bool
+
+> Default: false
+
+When enabled, makes the `pacm_3D`'s follow movement feel heavier and provides a more smooth follow behaviour.
+
+##### Dampening Value
+> Type: Float
+
+> Default: 10.0
+
+Determines the damping value. Lower value leads to slower/heavier camera movement.
+
+#### Framed Follow
+Not added yet. See [#78]
+
+#### 
 
 ## Look At
 Changes the rotation of the pcam_3D by constantly looking at a given Target.
@@ -110,7 +131,7 @@ More information can be found at the [Godot's Tween EaseType documentation](http
 # Methods
 
 ## `void set_priority(int priority)`
-> Example: `pcam3D.set_priority(10)`
+> Example: `pcam_3D.set_priority(10)`
 
 Sets the priority of a given pcam - use this to switch between `pcams`.
 Note: While it's possible to set the priority property of a pcam directly, it's shorter to use the setter method, as it does the exact same thing.
