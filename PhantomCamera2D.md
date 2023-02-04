@@ -57,7 +57,27 @@ Determines the damping value. Lower value leads to slower/heavier camera movemen
 
 #### Simple Follow
 
-#### Framed Follow
+##### Follow Target Offset
+> Type: Vector2
+
+> Default: Vector3(0, 0)
+
+Sets the offset from the follow target. Use to it to position the `pcam2D` relative to its target.
+
+##### Dampening
+> Type: Bool
+
+> Default: false
+
+When enabled, makes the `pacm_2D`'s follow movement feel heavier and provides a more smooth follow behaviour.
+
+##### Dampening Value
+> Type: Float
+
+> Default: 10.0
+
+Determines the damping value. Lower value leads to slower/heavier camera movement.
+
 
 ### Follow Target Offset
 > Type: Vector2
