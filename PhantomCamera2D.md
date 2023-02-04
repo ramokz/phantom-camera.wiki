@@ -4,6 +4,8 @@
 
 Is used in 2D scenes and allows for following any node that is inherited from `Node2D`.
 
+⚠️ A scene must contain a [`pcam_host`](https://github.com/ramokz/phantom-camera/wiki/PhantomCameraHost) for the `pcam_2D` node to work.
+
 ### Example Scene
 Can be found in: `res://addons/phantom_camera/examples/2DExampleScene.tscn`
 
