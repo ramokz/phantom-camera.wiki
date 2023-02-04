@@ -22,7 +22,7 @@ Determines which Phantom Camera is currently used. The one with the highest prio
 
 Changing this property will send an event to the scene's pcam_host, which will then determine whether if the Priority value is greater than or equal to the current highest pcam property in the scene and reattach the Camera2D accordingly.
 
-## Follow
+## 🏃 Follow
 Enables the pcam to copy the movement of an assigned Node.
 
 ### Follow Target
@@ -30,7 +30,7 @@ Enables the pcam to copy the movement of an assigned Node.
 
 > Default: null
 
-Determines which Node2D should be followed. The `pcam2D` will follow the position of the Follow Target based on the Follow Mode and its parameters.
+Determines which `Node2D` should be followed. The `pcam2D` will follow the position of the Follow Target based on the Follow Mode and its parameters.
 
 ### Follow Mode
 > Type: Enum
@@ -44,14 +44,15 @@ Disables any follow logic. This is to prevent any unintended behaviour after ass
 
 #### Glued Follow
 Mimics the positional movement of the target.
-##### Parameters
 
-_Dampening_
+##### Dampening
 > Type: Bool
+
 > Default: false
 
-Dampening Value
+##### Dampening Value
 > Type: Float
+
 > Default: 10.0
 Determines the damping value. Lower value leads to slower/heavier camera movement.
 
@@ -86,14 +87,14 @@ Determines the damping value. Lower value leads to slower/heavier camera movemen
 
 Sets the offset from the follow target. Use to it to position the pcam node relative to its target.
 
-## Zoom
+## 📷 Zoom
 > Type: Vector2
 
 > Default: (0, 0)
 
 Sets the zoom level for the Camera2D.
 
-## Tween Properties
+## 🌀 Tween Properties
 
 Defines the tweening animation that occurs when moving to this pcam.
 
