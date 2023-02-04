@@ -106,7 +106,7 @@ More information can be found at the [Godot's Tween EaseType documentation](http
 # Methods
 
 ## `void set_priority(int priority)`
-> Example: `pcam2D.set_priority(10)`
+> Example: `pcam_2D.set_priority(10)`
 
 Sets the priority of a given pcam - use this to switch between pcams.
 Note: While it's possible to set the priority property of a pcam directly, it's shorter to use the setter method, as it does the exact same thing.
