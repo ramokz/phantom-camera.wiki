@@ -2,7 +2,7 @@
 # Overview
 > Inherits: Node3D
 
-Is used in 3D scenes and allows for following and/or looking at any node that is inherited from `Node3D`.
+Shorten to `pcam_3D`, is used in 3D scenes and allows for following and/or looking at any node that is inherited from `Node3D`.
 
 ⚠️ A scene must contain a [`pcam_host`](https://github.com/ramokz/phantom-camera/wiki/PhantomCameraHost) for the `pcam_3D` node to work.
 
