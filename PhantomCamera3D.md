@@ -83,7 +83,7 @@ When enabled, makes the `pacm_3D`'s follow movement feel heavier and provides a 
 Determines the damping value. Lower value leads to slower/heavier camera movement.
 
 #### Framed Follow
-Not added yet. See [#78]
+Not added yet. See [#78](https://github.com/ramokz/phantom-camera/issues/78)
 
 #### 
 
