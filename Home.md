@@ -13,7 +13,7 @@ Its purpose is to contain the positional and rotational data that should be appl
 | **PhantomCamera2D** (`pcam_2D`) | **PhantomCamera3D** (`pcam_3D`) |
 |---------------------------------|---------------------------------|
 | ![Wiki-PhantomCamera2D](https://user-images.githubusercontent.com/5159399/216775720-f97259db-b8d8-4e52-a995-d82f35abe2f7.png) | ![Wiki-PhantomCamera3D](https://user-images.githubusercontent.com/5159399/216775794-37266ea3-9287-43f2-93ea-01168b725867.png) |
-| Read Documentation (Link TBA) | Read Documentation (Link TBA) |
+| [Read Documentation](https://github.com/ramokz/phantom-camera/wiki/PhantomCamera2D)  | [Read Documentation](https://github.com/ramokz/phantom-camera/wiki/PhantomCamera3D) |
 
 
 ## PhantomCameraHost (`pcam_host`)
