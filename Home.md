@@ -1,7 +1,11 @@
 # Documentation
 
 ## What is Phantom Camera?
-**TBA**
+This plugin is designed to manage and control `Camera2D` and `Camera3D` nodes in 2D and 3D scenes, respectively.
+
+It allows for common behaviours such as following and looking at specific nodes, but also adds slightly more advance options such as smoothing or heavy camera movement and the ability to animate between specific camera positions on demand.
+
+In practice, it purely overrides the properties of a given `Camera2D` or `Camera3D` node. It's heavily inspired by a Unity package called Cinemachine.
 
 # Usage Overview
 
@@ -18,8 +22,6 @@ Its purpose is to contain the positional and rotational data that should be appl
 
 ## PhantomCameraHost
 Manages a scene's `pcam_2D`/`pcam_3D` and `Camera2D`/`Camera3D`. This node decides which `pcam_2D`/`pcam_3D` the `Camera2D`/`Camera3D` should be attached to and, consequently, what logic is should follow. For all intents and purposes, it's a set and forget node once it's a child of a `Camera2D`/`Camera3D`.
-
-⚠️ Note: For the time being, only one `pcam_host` can exist in a given scene. Attempting to add another will remove and free it from memory the instant it enters the tree. This will be changed once [#26](https://github.com/ramokz/phantom-camera/issues/26) gets implemented.
 
 | **PhantomCameraHost** (`pcam_host`) |
 |-------------------------------------|
