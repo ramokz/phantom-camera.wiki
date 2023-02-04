@@ -32,6 +32,7 @@ Enables the pcam to copy the movement of an assigned Node.
 
 Determines which Node3D should be followed. The `pcam3D` will follow the position of the Follow Target based on the Follow Mode and its parameters.
 
+
 ### Follow Mode
 > Type: Enum
 
@@ -82,10 +83,6 @@ When enabled, makes the `pacm_3D`'s follow movement feel heavier and provides a 
 
 Determines the damping value. Lower value leads to slower/heavier camera movement.
 
-#### Framed Follow
-Not added yet. See [#78](https://github.com/ramokz/phantom-camera/issues/78)
-
-#### 
 
 ## Look At
 Changes the rotation of the pcam_3D by constantly looking at a given Target.
