@@ -67,7 +67,7 @@ Determines the damping value. Lower value leads to slower/heavier camera movemen
 
 > Default: Vector3(0, 0, 1)
 
-Sets the offset from the follow target. Use to it to position the pcam node relative to its target. ⚠️ **Note** the 1 in the z value is to prevent. Attempting to set it to 0 will automatically set the z value to 0.001.  
+Sets the offset from the follow target. Use to it to position the `pcam3D` relative to its target. ⚠️ **Note** the 1 in the z value is to prevent. Attempting to set it to 0 will automatically set the z value to 0.001.  
 
 ##### Dampening
 > Type: Bool
