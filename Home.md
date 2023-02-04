@@ -26,5 +26,3 @@ For all intents and purposes, it's a set and forget node once it's a child of a 
 |-------------------------------------|
 | ![Wiki-Host](https://user-images.githubusercontent.com/5159399/216776259-3822e770-bd10-4699-8089-567158a31097.png) |
 | Read Documentation (Link TBA) |
-
-> ⚠️ Note A scene must use a pcam_host and either `pcam_2D` or `pcam_3D`, depending on whether if it's a 2D or 3D scene.
