@@ -22,7 +22,7 @@ Determines which Phantom Camera is currently used. The one with the highest prio
 
 Changing this property will send an event to the scene's pcam_host, which will then determine whether if the Priority value is greater than or equal to the current highest pcam property in the scene and reattach the Camera3D accordingly.
 
-## Follow
+## 🏃 Follow
 Enables the pcam to copy the movement of an assigned Node.
 
 ### Follow Target
@@ -84,7 +84,7 @@ When enabled, makes the `pacm_3D`'s follow movement feel heavier and provides a 
 Determines the damping value. Lower value leads to slower/heavier camera movement.
 
 
-## Look At
+## 👀 Look At
 Changes the rotation of the pcam_3D by constantly looking at a given Target.
 Note: This property is only for pcam_3D.
 ### Look At Target
@@ -95,7 +95,7 @@ Note: This property is only for pcam_3D.
 Sets the forward vector of the `pcam_3D` to point towards a target Node3D. In effect, makes the Camera3D always look at a given target.
 
 
-## Tween Properties
+## 🌀 Tween Properties
 
 Defines the tweening animation that occurs when moving to this pcam.
 
