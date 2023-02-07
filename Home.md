@@ -32,7 +32,7 @@ Its purpose is to contain the positional and rotational data that should be appl
       </a>
     </td>
 <td>
-      <a href="https://github.com/ramokz/phantom-camera/wiki/PhantomCamer3D">
+      <a href="https://github.com/ramokz/phantom-camera/wiki/PhantomCamera3D">
         <img src="https://user-images.githubusercontent.com/5159399/216775794-37266ea3-9287-43f2-93ea-01168b725867.png" alt="Phantom Camera 3D icon" />
       </a>
     </td>
