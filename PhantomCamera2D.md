@@ -56,15 +56,13 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
                 <code>null</code>
             </blockquote>
         </td>
-        <td width="1200">
+        <td>
             <p>
                 Determines which <code>Node2D</code> should be followed. The <code>pcam2D</code> will follow the position of the Follow Target based on the Follow Mode and its parameters.
             </p>
         </td>
     </tr>
 </table>
-
-<hr>
 
 ### Follow Mode
 <table>
@@ -274,7 +272,6 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
         </td>
     </tr>
 </table>
-<hr>
 
 ## 📷 Zoom
 <table>
@@ -291,7 +288,7 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
                 <code>Vector2(0, 0)</code>
             </blockquote>
         </td>
-        <td width="1200">
+        <td>
             <p>
                 Sets the zoom level for the Camera2D.
             </p>
@@ -315,7 +312,7 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
                 <code>1.0</code>
             </blockquote>
         </td>
-        <td width="1200">
+        <td>
             <p>
                 Sets the duration of the transition to this camera in seconds.
             </p>
@@ -338,7 +335,7 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
                 <code>Linear</code>
             </blockquote>
         </td>
-        <td width="1200">
+        <td>
             <p>
                 Sets the transition type, such as Sine, Circ, Bounce, when switching to this pcam.
             </p>
@@ -367,7 +364,7 @@ Enables the <code>pcam</code> to copy the movement of an assigned Node.
                 <code>EaseInOut</code>
             </blockquote>
         </td>
-        <td width="1200">
+        <td>
             <p>
                 Defines the ease used for the camera tween to this node.
             </p>
