@@ -1,8 +1,11 @@
 ⚠️ Page is work-in-progress ⚠️
 
-# Follow Mode
+# Follow
+
+## Follow Mode
 Enables the `pcam` to follow the location of either a single or multiple `Node2` or `Node3D`.
 
+### Properties 
 <table>
   <tr>
     <td width="1200" colspan="4">
@@ -50,6 +53,8 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
       </td>
     </tr>
 </table>
+
+<hr/>
 
 ## None
 
@@ -104,7 +109,7 @@ This is the simplest of the follow modes and, likely, requires additional extern
           <code>Node2D</code> Follow Target = <code>null</code>
         </h4>
         <p>
-          Sets a group of Nodes to be followed. An AABB (3D) and Rect2(2D) bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+          Determines which <code>Node2D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters.
         </p>
     </td>
     <td>
@@ -112,7 +117,7 @@ This is the simplest of the follow modes and, likely, requires additional extern
         <code>Node3D</code> Follow Target = <code>null</code>
       </h4>
       <p>
-        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> (below) and its parameters. 
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters. 
       </p>
     </td>
   </tr>
@@ -164,7 +169,7 @@ Has similar logic to glued, but with the additional option to be offset from its
           <code>Node2D</code> Follow Target = <code>null</code>
         </h4>
         <p>
-          Sets a group of Nodes to be followed. An AABB (3D) and Rect2(2D) bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+          Determines which <code>Node2D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters.
         </p>
     </td>
     <td>
@@ -172,7 +177,7 @@ Has similar logic to glued, but with the additional option to be offset from its
         <code>Node3D</code> Follow Target = <code>null</code>
       </h4>
       <p>
-        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> (below) and its parameters. 
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters. 
       </p>
     </td>
   </tr>
