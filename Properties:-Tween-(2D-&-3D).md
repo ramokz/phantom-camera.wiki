@@ -1,0 +1,134 @@
+# Tween
+
+## Duration
+### Properties
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>float</code> Duration = <code>1</code>
+      </h4>
+      <p>
+        Sets the duration of the transition to this camera in seconds. 
+      </p>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+## Transition
+### Properties
+<table>
+  <tr>
+    <td colspan="2" width="1200">
+      <h4>
+        <code>Tween.TransitionType</code> Transition = <code>Linear</code>
+      </h4>
+      <p>
+        Sets the transition type, such as Sine, Circ, Bounce, when switching to this <code>pcam</code>.
+      </p>
+      <p>
+        More information can be found at the <a href="https://docs.godotengine.org/en/latest/classes/class_tween.html#enum-tween-transitiontype">Godot's TransitionType documentation</a>.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Linear = <code>0</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Sine = <code>1</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Quint = <code>2</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Quart = <code>3</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Quad = <code>4</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Expo = <code>5</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Elastic = <code>6</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Cubic = <code>7</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Circ = <code>8</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Bounce = <code>9</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Back = <code>10</code>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+## Ease
+### Properties
+<table>
+  <tr>
+    <td colspan="2" width="1200">
+      <h4>
+        <code>Tween.EaseType</code> Transition = <code>EaseInOut</code>
+      </h4>
+      <p>
+        Defines the ease used for the camera tween to this node.
+      </p>
+      <p>
+        More information can be found at the <a href="https://docs.godotengine.org/en/latest/classes/class_tween.html#enum-tween-easetype">Godot's EaseType documentation</a>.
+      </p>
+      <p>
+        <b>Note:</b> The Ease property is disabled/hidden if the Transition property is set to Linear. This is to avoid any confusion due to Ease having no effect on a Linear Transition type. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      EaseIn = <code>0</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      EaseOut = <code>1</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      EaseInOut = <code>2</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      EaseOutIn = <code>3</code>
+    </td>
+  </tr>
+</table>
