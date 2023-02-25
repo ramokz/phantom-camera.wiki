@@ -1,68 +1,370 @@
 ⚠️ Page is work-in-progress ⚠️
 
 # Follow Mode
-Enables the `pcam` to copy the movement of either a single `Node2` or `Node3D`.
+Enables the `pcam` to follow the location of either a single or multiple `Node2` or `Node3D`.
+
+<table>
+  <tr>
+    <td width="1200" colspan="4">
+        <h4>
+          <code>enum</code> FollowMode = <code>None</code>
+        </h4>
+        <p>
+          Determines the logic of which and how many targets should be followed.
+        </p>
+        <p>
+          The options are:
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="center">
+        TBD
+      </td>
+      <td>
+        <a href="">None</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="center">
+        TBD
+      </td>
+      <td>
+        <a href="">Glued Follow</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="center">
+        TBD        
+      </td>
+      <td>
+        <a href="">Simple Follow</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="center">
+        TBD
+      </td>
+      <td>
+        <a href="">Group Follow</a>
+      </td>
+    </tr>
+</table>
 
 ## None
 
 This is the default Follow Mode, where all follow logic is disabled. This is to prevent any unintended behavior after assigning a Follow target. 
 
+<hr/>
+
 ## Glued Follow
 Mimics the positional movement of the target.
 
-This is the simplest of the follow modes and, likely, requires additional external logic to be utilized.
+This is the simplest of the follow modes and, likely, requires additional external logic.
 
 ### Properties
 
-#### `bool` Damping = `false`
-Enables damping follow movement, which leads to heavier / slower camera follow movement. 
+<table>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+        <h4>
+          <code>Node2D</code> Follow Target = <code>null</code>
+        </h4>
+        <p>
+          Sets a group of Nodes to be followed. An AABB (3D) and Rect2(2D) bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+        </p>
+    </td>
+    <td>
+      <h4>
+        <code>Node3D</code> Follow Target = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> (below) and its parameters. 
+      </p>
+    </td>
+  </tr>
+</table>
 
-### `float` Damping Value = `1`
-> Requires: Damping = true
-
-Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+<hr/>
 
 ## Simple Follow
 Has similar logic to glued, but with the additional option to be offset from its target location.
 
 ### Properties
+<table>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+        <h4>
+          <code>Node2D</code> Follow Target = <code>null</code>
+        </h4>
+        <p>
+          Sets a group of Nodes to be followed. An AABB (3D) and Rect2(2D) bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+        </p>
+    </td>
+    <td>
+      <h4>
+        <code>Node3D</code> Follow Target = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> (below) and its parameters. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>Vector2</code> Target Offset = <code>Vector2(0,0)</code>
+      </h4>
+      <blockquote>
+        Requires: <code>Follow Target</code> = <code>Node2D</code>
+      </blockquote>
+      <p>
+        Offsets the targeted centre of the Rect2's bounding box.
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
+      </h4>
+      <blockquote>
+        Requires: <code>Follow Target</code> = <code>Node3D</code>
+      </blockquote>
+      <p>
+        Offsets the targeted centre of the AABB's bounding box.
+      </p>
+    </td>
+  </tr>
+</table>
 
-#### `Vector2 / Vector3` Target Offset = Vector2(0,0,0) / Vector3(0,0,0)
-Sets the offset from the follow target. Use to it to position the pcam2D relative to its target. 
-
-
-#### `bool` Damping = `false`
-Enables damping follow movement, which leads to heavier / slower camera follow movement. 
-
-
-#### `float` Damping Value = `1`
-> Requires: Damping = true
-
-Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
-
+<hr/>
 
 ## Group Follow
 Allows for multiple nodes to be selected.
 
+###  Properties
+
 <table>
-    <thead>
-        <th colspan="2" align="left">
-            <h3>Properties</h3>
-        </th>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-               <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/> 
-            </td>
-            <td>
-               <h4> <code>Array</code> `Array` Group Targets </h4>
-               Sets a group of Nodes to be followed. An AABB bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
-            </td>
-        </tr>
-    </tbody>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>Array</code> Group Targets = <code>null</code>
+        </h4>
+        <p>
+          Sets a group of Nodes to be followed. An AABB (3D) and Rect2(2D) bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <p>Equivalent of this in 2D is defined in the <a href="#"><code>Zoom Property</code></a></p>
+    </td>
+    <td>
+      <h4>
+        <code>float</code> Distance = <code>1</code>
+      </h4>
+      <p>Sets a group of Nodes to be followed. An AABB bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>bool</code> Auto Zoom = <code>false</code>
+      </h4>
+      <p>
+        Sets a group of Nodes to be followed. An AABB bounding box will be created around the target Nodes where the camera will track the centre of this bounding box.
+      </p>
+    </td>
+    <td>
+      <h4>
+        <code>bool</code> Auto Distance = <code>false</code>
+      </h4>
+      <p>
+        Enables the camera to automatically distance itself based on the targets' distances between each other.
+      </p>
+      <p>
+        It looks at the longest axis between the different targets and interpolates the distance length between the <code>Minimum Distance</code> and <code>Maximum Distance</code> properties below.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>float</code> Min Zoom = <code>1</code>
+      </h4>
+      <p>
+        Sets the minimum zoom level for the camera.
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>float</code> Min Distance = <code>1</code>
+      </h4>
+      <p>
+        Sets the minimum distance between the camera.
+      </p>
+      <p>
+        <b>Note:</b> This distance will only ever be reached when all the targets' positions are in the exact same <code>Vector3</code> coordinate. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>float</code> Max Zoom = <code>5</code>
+      </h4>
+      <p>
+        Sets the maximum zoom level between the camera.
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>float</code> Max Distance = <code>5</code>
+      </h4>
+      <p>
+        Sets the maximum distance between the camera.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>Vector4</code> Zoom Margin = <code>Vector4(0,0,0,0)</code>
+      </h4>
+      <p>
+        Determines how close to the edges the targets are allowed to be.
+      </p>
+      <p>
+        The Vector4 parameter order goes: Left - Top - Right - Bottom.
+      </p>
+      <p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>float</code> Auto Distance Divisor = <code>10</code>
+      </h4>
+      <p>
+        Determines the speed of the <code>Auto Distance</code> calculation reaches the maximum distance. The higher the value, the faster the maximum distance is reached.
+      </p>
+      <p>  
+        This value should be based on the sizes of the Distance Limitations above. E.g. if the value between the <code>Minimum Distance</code> and <code>Maximum Distance</code> is small short, consider keeping the number low and vice versa.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>Vector2</code> Target Offset = <code>Vector2(0,0)</code>
+      </h4>
+      <p>
+        Offsets the targeted centre of the Rect2's bounding box.
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
+      </h4>
+      <p>
+        Offsets the targeted centre of the AABB's bounding box.
+      </p>
+    </td>
+  </tr>
 </table>
-
-#### `float` Distance = `1`
-
-#### `bool` Auto Distance = `false`
