@@ -288,6 +288,9 @@ Allows for multiple nodes to be selected.
       <p>
         It looks at the longest axis between the different targets and interpolates the distance length between the <code>Minimum Distance</code> and <code>Maximum Distance</code> properties below.
       </p>
+      <p>
+        <b>Note:</b> Enabling this property hides and disables the Distance property (above) as this effectively overrides that value.
+      </p>
     </td>
   </tr>
   <tr>
