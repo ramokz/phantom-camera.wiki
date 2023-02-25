@@ -33,7 +33,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD
       </td>
       <td>
-        <a href="">Glued Follow</a>
+        <a href="">Glued</a>
       </td>
     </tr>
     <tr>
@@ -41,7 +41,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD        
       </td>
       <td>
-        <a href="">Simple Follow</a>
+        <a href="">Simple</a>
       </td>
     </tr>
     <tr>
@@ -49,7 +49,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD
       </td>
       <td>
-        <a href="">Group Follow</a>
+        <a href="">Group</a>
       </td>
     </tr>
 </table>
@@ -62,7 +62,7 @@ This is the default Follow Mode, where all follow logic is disabled. This is to 
 
 <hr/>
 
-## Glued Follow
+## Glued
 Mimics the positional movement of the target.
 
 This is the simplest of the follow modes and, likely, requires additional external logic.
@@ -125,7 +125,7 @@ This is the simplest of the follow modes and, likely, requires additional extern
 
 <hr/>
 
-## Simple Follow
+## Simple
 Has similar logic to glued, but with the additional option to be offset from its target location.
 
 ### Properties
@@ -209,7 +209,7 @@ Has similar logic to glued, but with the additional option to be offset from its
 
 <hr/>
 
-## Group Follow
+## Group
 Allows for multiple nodes to be selected.
 
 ###  Properties
