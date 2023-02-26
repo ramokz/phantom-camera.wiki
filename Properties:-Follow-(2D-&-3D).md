@@ -1,5 +1,3 @@
-⚠️ Page is work-in-progress ⚠️
-
 # Follow
 
 ## Follow Mode
@@ -21,32 +19,40 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
       </td>
     </tr>
     <tr>
-      <td align="center" valign="center">
-        TBD
+      <td width="140"align="center" valign="center">
+          <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#none">
+            <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-None.svg"/>
+          </a>
       </td>
       <td>
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#none">None</a>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="center">
-        TBD
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#glued">
+          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Glued.svg"/>
+        </a>
       </td>
       <td>
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#glued">Glued</a>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="center">
-        TBD        
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#simple">
+          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Simple.svg"/>
+        </a>
       </td>
       <td>
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#simple">Simple</a>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="center">
-        TBD
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#group">
+          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Group.svg"/>
+        </a>
       </td>
       <td>
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#group">Group</a>
@@ -56,11 +62,15 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
 
 <hr/>
 
+<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-None.svg"/>
+
 ## None
 
 This is the default Follow Mode, where all follow logic is disabled. This is to prevent any unintended behavior after assigning a Follow target. 
 
 <hr/>
+
+<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Glued.svg"/>
 
 ## Glued
 Mimics the positional movement of the target.
@@ -124,6 +134,8 @@ This is the simplest of the follow modes and, likely, requires additional extern
 </table>
 
 <hr/>
+
+<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Simple.svg"/>
 
 ## Simple
 Has similar logic to glued, but with the additional option to be offset from its target location.
@@ -208,6 +220,8 @@ Has similar logic to glued, but with the additional option to be offset from its
 </table>
 
 <hr/>
+
+<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Group.svg"/>
 
 ## Group
 Allows for multiple nodes to be selected.
