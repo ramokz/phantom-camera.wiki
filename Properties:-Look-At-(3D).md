@@ -1,11 +1,11 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At.svg" height="256">
 
 # Look At
+Modifies the rotational value of the <code>Camera3D</code>. As the name implies, it uses the built-in Godot method for keeping a persistent look at a given target.
 
 ## Look At Mode
 
-
-Sets the forward vector of the `pcam_3D` to point towards either a single or multiple `Node3D`. In effect, this overrides the rotational property.
+Sets the forward vector of the `PhantomCamera3D` to point towards either a single or multiple `Node3D`. In effect, this overrides the rotational property.
 
 ### Properties 
 <table>
