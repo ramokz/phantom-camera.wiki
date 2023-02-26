@@ -9,7 +9,7 @@ Shorten to `pcam_2D`, is used in 2D scenes and allows for following any node tha
 ### Example Scene
 Can be found in: `res://addons/phantom_camera/examples/2DExampleScene.tscn`
 
-# Properties
+# Features
 <table>
   <tr>
     <td width="100">
