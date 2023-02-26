@@ -1,6 +1,10 @@
+<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Tween.svg" height="256">
+
 # Tween
 
 ## Duration
+Determines how long the transition between the previously active <code>PhantomCamera</code> and this one will be.
+
 ### Properties
 <table>
   <tr>
@@ -9,7 +13,7 @@
         <code>float</code> Duration = <code>1</code>
       </h4>
       <p>
-        Sets the duration of the transition to this camera in seconds. 
+        The duration of the transition to this camera in seconds. 
       </p>
     </td>
   </tr>
