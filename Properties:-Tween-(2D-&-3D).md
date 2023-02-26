@@ -1,6 +1,9 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Tween.svg" height="256">
 
 # Tween
+Defines how <code>PhantomCameras</code> transitions between one another.
+
+By default it'll linearly ease from one to another, but can be changed to many other types.
 
 ## Duration
 Determines how long the transition between the previously active <code>PhantomCamera</code> and this one will be.
@@ -13,7 +16,10 @@ Determines how long the transition between the previously active <code>PhantomCa
         <code>float</code> Duration = <code>1</code>
       </h4>
       <p>
-        The duration of the transition to this camera in seconds. 
+        The duration of the transition to this camera in seconds.
+      </p>
+      <p>
+        For an instant switch between <code>PhantomCameras</code> apply a value of 0.
       </p>
     </td>
   </tr>
