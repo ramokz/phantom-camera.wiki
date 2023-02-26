@@ -15,7 +15,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
   <tr>
     <td width="100">
       <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Priority-(2D-&-3D)">
-        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Priority.svg"/>
+        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Priority.svg" width="100" height="100"/>
       </a>
     </td>
     <td width="1200">
@@ -30,7 +30,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
   <tr>
     <td width="100">
       <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">
-        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Follow.svg"/>
+        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Follow.svg" width="100" height="100"/>
       </a>
     </td>
     <td width="1200">
@@ -45,7 +45,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
   <tr>
     <td width="100">
       <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)">
-        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Look-At.svg"/>
+        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Look-At.svg" width="100" height="100"/>
       </a>
     </td>
     <td width="1200">
@@ -60,7 +60,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
   <tr>
     <td width="100">
       <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Tween-(2D-&-3D)">
-        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Tween.svg"/>
+        <img src="https://github.com/ramokz/phantom-camera/blob/94cd88bac148e4d2f2e53bb0b3f370827d14fc4d/.github/assets/Icon-Tween.svg" width="100" height="100"/>
       </a>
     </td>
     <td width="1200">
