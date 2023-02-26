@@ -25,7 +25,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD
       </td>
       <td>
-        <a href="">None</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#none">None</a>
       </td>
     </tr>
     <tr>
@@ -33,7 +33,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD
       </td>
       <td>
-        <a href="">Glued</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#glued">Glued</a>
       </td>
     </tr>
     <tr>
@@ -41,7 +41,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD        
       </td>
       <td>
-        <a href="">Simple</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">Simple</a>
       </td>
     </tr>
     <tr>
@@ -49,7 +49,7 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
         TBD
       </td>
       <td>
-        <a href="">Group</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">Group</a>
       </td>
     </tr>
 </table>
