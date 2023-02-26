@@ -21,7 +21,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Priority-(2D-&-3D)">Priority</a>
       </h3>
       <p>
-        Determines which <code>pcam_3D</code> should be active with the <code>Camera3D</code>
+        Determines which <code>pcam_3D</code> should be active with the <code>Camera3D</code>.
       </p>
     </td>
   </tr>
