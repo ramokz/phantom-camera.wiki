@@ -24,7 +24,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     </tr>
     <tr>
       <td width="140"align="center" valign="center">
-        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#none">
           <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-None.svg"/>
         </a>
       </td>
@@ -34,7 +34,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     </tr>
     <tr>
       <td width="140" align="center" valign="center">
-        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#mimic">
           <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Mimic.svg"/>
         </a>
       </td>
@@ -44,7 +44,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     </tr>
     <tr>
       <td width="140" align="center" valign="center">
-        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#simple">
           <img src="https://github.com/ramokz/phantom-camera/blob/c6e29a14702b4fd32d7df59d27fe1ebe9ae15215/.github/assets/Icon-Look-At-Simple.svg"/>
         </a>
       </td>
@@ -54,7 +54,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     </tr>
     <tr>
       <td width="140" align="center" valign="center">
-        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#group">
           <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Group.svg"/>
         </a>
       </td>
