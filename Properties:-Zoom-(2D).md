@@ -1,6 +1,7 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Zoom.svg" height="256">
 
 # Zoom
+Overrides the zoom level for the <code>Camera2D</code>. 
 
 ### Properties
 
