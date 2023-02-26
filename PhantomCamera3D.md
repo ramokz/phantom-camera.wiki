@@ -9,7 +9,7 @@ Shorten to `pcam_3D`, is used in 3D scenes and allows for following any node tha
 ### Example Scene
 Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
 
-# Properties
+# Features
 
 <table>
   <tr>
