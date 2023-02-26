@@ -20,7 +20,7 @@ Can be found in: `res://addons/phantom_camera/examples/2DExampleScene.tscn`
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Priority-(2D-&-3D)">Priority</a>
       </h3>
       <p>
-        Define how the <code>Camera2D</code> should follow.
+        Determines which <code>pcam_2D</code> should be active with the <code>Camera2D</code>.
       </p>
     </td>
   </tr>
