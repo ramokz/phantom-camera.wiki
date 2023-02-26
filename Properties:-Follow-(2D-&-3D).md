@@ -260,7 +260,7 @@ Allows for multiple nodes to be selected.
   </tr>
   <tr>
     <td align="center">
-      <p>Equivalent of this in 2D is defined in the <a href="#"><code>Zoom Property</code></a></p>
+      <p>Equivalent of this in 2D is defined in the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Zoom-(2D)"><code>Zoom Property</code></a></p>
     </td>
     <td>
       <h4>
