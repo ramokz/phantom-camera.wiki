@@ -1,14 +1,17 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At.svg" height="256">
 
-# Look At
+<h1>Look At</h1>
 
-Modifies the rotational value of the <code>Camera3D</code>. As the name implies, it uses the built-in Godot method for keeping a persistent look at a given target.
+<p>
+    Modifies the rotational value of the <code>Camera3D</code>. As the name implies, it uses the built-in Godot method for keeping a persistent look at a given target.
+</p>
+<h2>Look At Mode</h2>
 
-## Look At Mode
+<p>
+    Sets the forward vector of the `PhantomCamera3D` to point towards either a single or multiple `Node3D`. In effect, this overrides the rotational property.
+</p>
 
-Sets the forward vector of the `PhantomCamera3D` to point towards either a single or multiple `Node3D`. In effect, this overrides the rotational property.
-
-### Properties
+<h3>Properties</h3>
 <table>
   <tr>
     <td width="1200" colspan="4">
@@ -75,9 +78,10 @@ This is the default Look At Mode, where all look at logic is disabled. This is t
 <hr>
 
 <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Mimic.svg" height="128"/>
-
-## Mimic
+<h2>Mimic</h2>
+<p>
 The simplest of the available options. Effectively copies the rotational value of the targeted `Node3D`
+</p>
 
 ### Properties
 <table>
@@ -96,13 +100,15 @@ The simplest of the available options. Effectively copies the rotational value o
 <hr>
 
 <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Simple.svg" height="128"/>
-
-## Simple
+<h2>Simple</h2>
+<p>
 Similar to `Mimic`, but allows for offsetting the position that is being looked at.
+</p>
+<a href="https://raw.githubusercontent.com/ramokz/phantom-camera/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/3D-LookAt-Simple.mp4">
+    <b>Video Example</b>
+</a>
 
-<video src=".github/assets/videos/3D-LookAt-Simple.mp4"/>
-
-### Properties
+<h3> Properties </h3>
 <table>
   <tr>
     <td width="1200">
@@ -133,11 +139,15 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
 
 <h2>Group</h2>
 
-<video src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/2D-Follow-Simple.mp4" width="200" height="400"/>
+<p>
+    Allows for multiple targets to be looked at. The camera will look at the averaged, or the centre, of the assigned targets' Vector3 coordinate.
+</p>
 
-Allows for multiple targets to be looked at. The camera will look at the averaged, or the centre, of the assigned targets' Vector3 coordinate.
+<a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-LookAt-Group.mp4">
+    <b>Video Example</b>
+</a>
 
-### Properties
+<h3> Properties </h3>
 <table>
   <tr>
     <td width="1200">
