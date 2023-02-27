@@ -1,14 +1,49 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Tween.svg" height="256">
 
-# Tween
-Defines how <code>PhantomCameras</code> transitions between one another.
+<h1>Tween</h1>
+<p>
+    Defines how <code>PhantomCameras</code> transitions between one another.
+</p>
 
-By default it'll linearly ease from one to another, but can be changed to many other types.
+<p>
+    By default it'll linearly ease from one to another, but can be changed to many other types.
+</p>
 
-## Duration
-Determines how long the transition between the previously active <code>PhantomCamera</code> and this one will be.
+<table>
+    <thead>
+        <tr>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera2D</b>
+            </th>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera3D</b>
+            </th>
+        </tr>
+    </thead>
+    <tr>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Tweening.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+        <td align="center">
+            <a href=https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Tweening.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+    </tr>
+</table>
 
-### Properties
+<h2>Duration</h2>
+<p>
+    Determines how long the transition between the previously active <code>PhantomCamera</code> and this one will be.
+</p>
+
+<h3>Properties</h3>
 <table>
   <tr>
     <td width="1200">
@@ -27,8 +62,8 @@ Determines how long the transition between the previously active <code>PhantomCa
 
 <hr>
 
-## Transition
-### Properties
+<h2>Transition</h2>
+<h3>Properties</h3>
 <table>
   <tr>
     <td colspan="2" width="1200">
@@ -102,8 +137,8 @@ Determines how long the transition between the previously active <code>PhantomCa
 
 <hr>
 
-## Ease
-### Properties
+<h2> Ease</h2>
+<h3>Properties</h3>
 <table>
   <tr>
     <td colspan="2" width="1200">
