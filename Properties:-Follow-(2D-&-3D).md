@@ -1,9 +1,43 @@
-# Follow
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Follow.svg" height="256">
 
-## Follow Mode
-Enables the `pcam` to follow the location of either a single or multiple `Node2` or `Node3D`.
+<h1>Follow</h1>
 
-### Properties 
+<table>
+    <thead>
+        <tr>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera2D</b>
+            </th>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera3D</b>
+            </th>
+        </tr>
+    </thead>
+    <tr>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Example.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Example.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+    </tr>
+</table>
+
+<h2>Follow Mode</h2>
+
+<p>
+    Enables the <code>PhantomCamera</code> to follow the location of either a single or multiple <code>Node2</code> or <code>Node3D</code>.
+</p>
+
+<h3>Properties</h3>
 <table>
   <tr>
     <td width="1200" colspan="4">
@@ -64,20 +98,53 @@ Enables the `pcam` to follow the location of either a single or multiple `Node2`
 
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-None.svg"/>
 
-## None
+<h2>None</h2>
 
-This is the default Follow Mode, where all follow logic is disabled. This is to prevent any unintended behavior after assigning a Follow target. 
+This is the default Follow Mode, where all follow logic is disabled. This is to prevent any unintended behavior after assigning a Follow target.
 
 <hr/>
 
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Glued.svg"/>
 
-## Glued
+<h2>Glued</h2>
 Mimics the positional movement of the target.
 
-This is the simplest of the follow modes and, likely, requires additional external logic.
+<p>
+    This is the simplest of the follow modes and, likely, requires additional external logic.
+</p>
 
-### Properties
+<table>
+    <thead>
+          <tr>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera2D</b>
+            </th>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera3D</b>
+            </th>
+          </tr>
+    </thead>
+<tr>
+    <td align="center">
+        <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Glued.mp4">
+        <b>Example Video</b>
+        </a> 
+    </td>
+    <td align="center">
+        <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Glued.mp4">
+        <b>Example Video</b>
+        </a> 
+    </td>
+</tr>
+</table>
+
+
+
+<h3>Properties</h3>
 
 <table>
   <tr>
@@ -137,10 +204,42 @@ This is the simplest of the follow modes and, likely, requires additional extern
 
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Simple.svg"/>
 
-## Simple
-Has similar logic to glued, but with the additional option to be offset from its target location.
+<h2>Simple</h2>
 
-### Properties
+<p>
+    Has similar logic to glued, but with the additional option to be offset from its target location.
+</p>
+
+<table>
+    <thead>
+        <tr>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera2D</b>
+            </th>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera3D</b>
+            </th>
+        </tr>
+    </thead>
+    <tr>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Simple.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Simple.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+    </tr>
+</table>
+
+<h3>Properties</h3>
 <table>
   <tr>
     <td colspan="2">
@@ -223,10 +322,42 @@ Has similar logic to glued, but with the additional option to be offset from its
 
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Group.svg"/>
 
-## Group
-Allows for multiple nodes to be selected.
+<h2>Group</h2>
 
-###  Properties
+<p>
+    Allows for multiple nodes to be selected.
+</p>
+
+<table>
+    <thead>
+        <tr>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera2D</b>
+            </th>
+            <th align="center" valign="top" width="1200">
+              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+              <br/>
+              <b>PhantomCamera3D</b>
+            </th>
+        </tr>
+    </thead>
+    <tr>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Group.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+        <td align="center">
+            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Group.mp4">
+                <b>Example Video</b>
+            </a> 
+        </td>
+    </tr>
+</table>
+
+<h3>Properties</h3>
 
 <table>
   <tr>
