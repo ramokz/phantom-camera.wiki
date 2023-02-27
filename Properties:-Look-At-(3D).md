@@ -133,7 +133,7 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
 
 <h2>Group</h2>
 
-<video src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/3D-LookAt-Group.mp4"/>
+<video src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/2D-Follow-Simple.mp4" width="200" height="400"/>
 
 Allows for multiple targets to be looked at. The camera will look at the averaged, or the centre, of the assigned targets' Vector3 coordinate.
 
