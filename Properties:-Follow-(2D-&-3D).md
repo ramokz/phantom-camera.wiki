@@ -55,7 +55,7 @@
     <tr>
       <td width="140"align="center" valign="center">
           <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#none">
-            <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-None.svg"/>
+            <img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-None.svg"/>
           </a>
       </td>
       <td>
@@ -65,7 +65,7 @@
     <tr>
       <td width="140"align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#glued">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Glued.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Glued.svg"/>
         </a>
       </td>
       <td>
@@ -75,7 +75,7 @@
     <tr>
       <td width="140"align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#simple">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Simple.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Simple.svg"/>
         </a>
       </td>
       <td>
@@ -85,7 +85,7 @@
     <tr>
       <td width="140"align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#group">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Group.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Group.svg"/>
         </a>
       </td>
       <td>
@@ -96,7 +96,7 @@
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-None.svg"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-None.svg"/>
 
 <h2>None</h2>
 
@@ -104,7 +104,7 @@ This is the default Follow Mode, where all follow logic is disabled. This is to 
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Glued.svg"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Glued.svg"/>
 
 <h2>Glued</h2>
 Mimics the positional movement of the target.
@@ -202,7 +202,7 @@ Mimics the positional movement of the target.
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Simple.svg"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Simple.svg"/>
 
 <h2>Simple</h2>
 
@@ -320,7 +320,7 @@ Mimics the positional movement of the target.
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Follow-Group.svg"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Group.svg"/>
 
 <h2>Group</h2>
 
