@@ -1,13 +1,14 @@
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At.svg" height="256">
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At.svg" height="256">
 
 # Look At
+
 Modifies the rotational value of the <code>Camera3D</code>. As the name implies, it uses the built-in Godot method for keeping a persistent look at a given target.
 
 ## Look At Mode
 
 Sets the forward vector of the `PhantomCamera3D` to point towards either a single or multiple `Node3D`. In effect, this overrides the rotational property.
 
-### Properties 
+### Properties
 <table>
   <tr>
     <td width="1200" colspan="4">
@@ -25,7 +26,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     <tr>
       <td width="140"align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#none">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-None.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-None.svg"/>
         </a>
       </td>
       <td>
@@ -35,7 +36,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     <tr>
       <td width="140" align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#mimic">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Mimic.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Mimic.svg"/>
         </a>
       </td>
       <td>
@@ -45,7 +46,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     <tr>
       <td width="140" align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#simple">
-          <img src="https://github.com/ramokz/phantom-camera/blob/c6e29a14702b4fd32d7df59d27fe1ebe9ae15215/.github/assets/Icon-Look-At-Simple.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Simple.svg"/>
         </a>
       </td>
       <td>
@@ -55,7 +56,7 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
     <tr>
       <td width="140" align="center" valign="center">
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)#group">
-          <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Group.svg"/>
+          <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Group.svg"/>
         </a>
       </td>
       <td>
@@ -66,14 +67,14 @@ Sets the forward vector of the `PhantomCamera3D` to point towards either a singl
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-None.svg" height="128"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-None.svg" height="128"/>
 
 ## None
 This is the default Look At Mode, where all look at logic is disabled. This is to prevent any unintended behavior after assigning a Look At target.
 
 <hr>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Mimic.svg" height="128"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Mimic.svg" height="128"/>
 
 ## Mimic
 The simplest of the available options. Effectively copies the rotational value of the targeted `Node3D`
@@ -94,10 +95,12 @@ The simplest of the available options. Effectively copies the rotational value o
 
 <hr>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/c6e29a14702b4fd32d7df59d27fe1ebe9ae15215/.github/assets/Icon-Look-At-Simple.svg" height="128"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Simple.svg" height="128"/>
 
 ## Simple
 Similar to `Mimic`, but allows for offsetting the position that is being looked at.
+
+<video src=".github/assets/videos/3D-LookAt-Simple.mp4"/>
 
 ### Properties
 <table>
@@ -126,9 +129,12 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
 <hr>
 
 
-<img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Look-At-Group.svg" height="128"/>
+<img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Group.svg" height="128"/>
 
-## Group
+<h2>Group</h2>
+
+<video src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/3D-LookAt-Group.mp4"/>
+
 Allows for multiple targets to be looked at. The camera will look at the averaged, or the centre, of the assigned targets' Vector3 coordinate.
 
 ### Properties
