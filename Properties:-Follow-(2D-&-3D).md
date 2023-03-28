@@ -2,35 +2,6 @@
 
 <h1>Follow</h1>
 
-<table>
-    <thead>
-        <tr>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera2D</b>
-            </th>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera3D</b>
-            </th>
-        </tr>
-    </thead>
-    <tr>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Example.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Example.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-    </tr>
-</table>
-
 <h2>Follow Mode</h2>
 
 <p>
@@ -113,37 +84,6 @@ Mimics the positional movement of the target.
     This is the simplest of the follow modes and, likely, requires additional external logic.
 </p>
 
-<table>
-    <thead>
-          <tr>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera2D</b>
-            </th>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera3D</b>
-            </th>
-          </tr>
-    </thead>
-<tr>
-    <td align="center">
-        <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Glued.mp4">
-        <b>Example Video</b>
-        </a> 
-    </td>
-    <td align="center">
-        <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Glued.mp4">
-        <b>Example Video</b>
-        </a> 
-    </td>
-</tr>
-</table>
-
-
-
 <h3>Properties</h3>
 
 <table>
@@ -209,35 +149,6 @@ Mimics the positional movement of the target.
 <p>
     Has similar logic to glued, but with the additional option to be offset from its target location.
 </p>
-
-<table>
-    <thead>
-        <tr>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera2D</b>
-            </th>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera3D</b>
-            </th>
-        </tr>
-    </thead>
-    <tr>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Simple.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Simple.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-    </tr>
-</table>
 
 <h3>Properties</h3>
 <table>
@@ -327,35 +238,6 @@ Mimics the positional movement of the target.
 <p>
     Allows for multiple nodes to be selected.
 </p>
-
-<table>
-    <thead>
-        <tr>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera2D</b>
-            </th>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera3D</b>
-            </th>
-        </tr>
-    </thead>
-    <tr>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Follow-Group.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Follow-Group.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-    </tr>
-</table>
 
 <h3>Properties</h3>
 
@@ -517,6 +399,89 @@ Mimics the positional movement of the target.
       </h4>
       <p>
         Offsets the targeted centre of the AABB's bounding box.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<hr/>
+
+<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Path.svg"/>
+
+<h2>Path</h2>
+
+<p>
+    Has similar logic to glued, but with the additional option to be offset from its target location.
+</p>
+
+<h3>Properties</h3>
+<table>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+        <h4>
+          <code>Node2D</code> Follow Target = <code>null</code>
+        </h4>
+        <p>
+          Determines which <code>Node2D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters.
+        </p>
+    </td>
+    <td>
+      <h4>
+        <code>Node3D</code> Follow Target = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>Path2D</code> Follow Path = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Path2D</code> the PhantomCamera2D should be bound to. The camera will follow the position of the <code>Follow Target</code> while sticking to the closest point on the path. 
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>Path3D</code> Follow Path = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Path3D</code> the PhantomCamera3D should be bound to. The camera will follow the position of the <code>Follow Target</code> while sticking to the closest point on the path. 
       </p>
     </td>
   </tr>
