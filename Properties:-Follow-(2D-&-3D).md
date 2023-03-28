@@ -406,7 +406,7 @@ Mimics the positional movement of the target.
 
 <hr/>
 
-<img src="https://github.com/ramokz/phantom-camera/blob/98213a142c8385f89ea1177cd4e6fd910fbf3ed9/.github/assets/icons/Follow-Path.svg"/>
+<img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Follow-Path.svg"/>
 
 <h2>Path</h2>
 
