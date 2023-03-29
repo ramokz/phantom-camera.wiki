@@ -6,37 +6,13 @@
 </p>
 
 <p>
-    By default it'll linearly ease from one to another, but can be changed to many other types.
+    Is a resource that can be reused in multiple PhantomCameras.
 </p>
 
-<table>
-    <thead>
-        <tr>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera2D</b>
-            </th>
-            <th align="center" valign="top" width="1200">
-              <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
-              <br/>
-              <b>PhantomCamera3D</b>
-            </th>
-        </tr>
-    </thead>
-    <tr>
-        <td align="center">
-            <a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/2D-Tweening.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-        <td align="center">
-            <a href=https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-Tweening.mp4">
-                <b>Example Video</b>
-            </a> 
-        </td>
-    </tr>
-</table>
+<p>
+    By default, it'll linearly ease from one to another, but can be changed to many other types.
+</p>
+
 
 <h2>Duration</h2>
 <p>
