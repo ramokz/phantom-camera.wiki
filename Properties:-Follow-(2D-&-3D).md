@@ -5,7 +5,7 @@
 <h2>Follow Mode</h2>
 
 <p>
-    Enables the <code>PhantomCamera</code> to follow the location of either a single or multiple <code>Node2D</code> or <code>Node3D</code>.
+    Enables the <code>PhantomCamera</code> to follow the location of either a one or many targets.
 </p>
 
 <h3>Properties</h3>
