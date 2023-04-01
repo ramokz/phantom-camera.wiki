@@ -5,7 +5,7 @@
 <h2>Follow Mode</h2>
 
 <p>
-    Enables the <code>PhantomCamera</code> to follow the location of either a single or multiple <code>Node2</code> or <code>Node3D</code>.
+    Enables the <code>PhantomCamera</code> to follow the location of either a single or multiple <code>Node2D</code> or <code>Node3D</code>.
 </p>
 
 <h3>Properties</h3>
@@ -421,7 +421,7 @@ Mimics the positional movement of the target.
 <h2>Path</h2>
 
 <p>
-    Has similar logic to glued, but with the additional option to be offset from its target location.
+   Follows a target while being positionally confined to a Path node. The position on the path is based on the closest baked point relative to the target's position.
 </p>
 
 <h3>Properties</h3>
