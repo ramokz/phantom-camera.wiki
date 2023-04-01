@@ -1,14 +1,5 @@
 # Documentation
 
-## What is Phantom Camera?
-This plugin is designed to manage and control `Camera2D` and `Camera3D` nodes in 2D and 3D scenes, respectively.
-
-It allows for common behaviours such as following and looking at specific nodes, but also adds slightly more advance options such as smoothing or heavy camera movement and the ability to animate between specific camera positions on demand.
-
-In practice, it purely overrides the properties of a given `Camera2D` or `Camera3D` node. It's heavily inspired by a Unity package called Cinemachine.
-
-# Usage Overview
-
 ## PhantomCamera
 Is the primary node type for this plugin and the one that needs to be actively used.
 
