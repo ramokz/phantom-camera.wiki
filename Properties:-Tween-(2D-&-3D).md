@@ -1,5 +1,11 @@
 <img src="https://github.com/ramokz/phantom-camera/blob/1beeeddb5d05aa78b8fefc9e9da9d5d544e438c0/.github/assets/Icon-Tween.svg" height="256">
 
+<br>
+
+<img src="https://raw.githubusercontent.com/ramokz/phantom-camera/2551d5060fba8d2d243ea84a9600ef380ef08046/.github/assets/icons/Resource.svg" width="32" />
+<br>
+<b>OBS:</b> This is a Resource type
+
 <h1>Tween</h1>
 <p>
     Defines how <code>PhantomCameras</code> transitions between one another.
