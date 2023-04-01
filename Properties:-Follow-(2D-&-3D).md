@@ -63,6 +63,16 @@
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#group">Group</a>
       </td>
     </tr>
+<tr>
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#path">
+          <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Follow-Path.svg"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#path">Path</a>
+      </td>
+    </tr>
 </table>
 
 <hr/>
