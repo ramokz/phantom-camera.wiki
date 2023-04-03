@@ -22,22 +22,22 @@
     </tr>
     <tr>
       <td width="140"align="center" valign="center">
-          <a href="https://github.com/ramokz/phantom-camera/wiki/_new#always">
-            <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Update-Mode-Never.svg"/>
+          <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Inactive-Update-Mode#always">
+            <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Update-Mode-Always.svg"/>
           </a>
       </td>
       <td>
-        <a href="https://github.com/ramokz/phantom-camera/wiki/_new#always">Always</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Inactive-Update-Mode#always">Always</a>
       </td>
     </tr>
     <tr>
       <td width="140"align="center" valign="center">
-        <a href="https://github.com/ramokz/phantom-camera/wiki/_new#never">
-          <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Update-Mode-Always.svg"/>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Inactive-Update-Mode#never">
+          <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Update-Mode-Never.svg"/>
         </a>
       </td>
       <td>
-        <a href="https://github.com/ramokz/phantom-camera/wiki/_new#never">Never</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Inactive-Update-Mode#never">Never</a>
       </td>
     </tr>
 </table>
@@ -46,9 +46,9 @@
 
 <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Update-Mode-Always.svg"/>
 <h2>Always</h2>
-Updates a <code>PhantomCamera's</code> <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)" target="_blank">Follow</a> and <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)" target="_blank">Look At</a> value every frame.
+Updates an inactive <code>PhantomCamera's</code> <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)" target="_blank">Follow</a> and <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Look-At-(3D)" target="_blank">Look At</a> value every frame.
 <br>
-This allows inactive <code>PhantomCameras</code> to always have their latest positional and rotational property values before becoming active.
+Allows inactive <code>PhantomCameras</code> to always have their latest positional and rotational property values before becoming active.
 
 This will provide the most accuracy, but also comes with the highest performance cost.
 
