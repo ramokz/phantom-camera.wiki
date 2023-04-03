@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/AnimationPlayer.svg" width="256"/>
 
-# AnimationPlayer Transitions
+# Transitions - AnimationPlayer
 
 To change between `PhantomCameras` using a `AnimationPlayer` node, just like with code, simply keyframe the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Priority-(2D-&-3D)">Priority</a>.
 
