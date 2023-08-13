@@ -34,12 +34,18 @@ It defines which <code>PhantomCamera</code> (<code>pcam</code>), a scene's <code
         <code>void</code> set_priority (int priority)</code>
       </h4>
       <blockquote><b>Example:</b> pcam.set_priority(value)</blockquote>
-      <p>
-        Sets the priority of a given <code>pcam</code> - use this to switch between <code>pcams</code> with code.
-      </p>
-      <p>
-        <b>Note:</b> While it's possible to set the priority property of a <code>pcam</code> directly, it's shorter to use the setter method, as it does the same thing.
-      </p>
+      <p>Assigns new Priority value.</p>
     </td>
   </tr>
+    <tr>
+        <td width="1200">
+          <h4>
+            <code>int</code> get_priority ()</code>
+          </h4>
+          <blockquote><b>Example:</b> pcam.set_priority(value)</blockquote>
+          <p>
+            Gets current Priority value.
+          </p>
+        </td>
+      </tr>
 </table>
