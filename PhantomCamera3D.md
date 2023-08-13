@@ -9,7 +9,7 @@ Shorten to `pcam_3D`, is used in 3D scenes and allows for following any node tha
 ### Example Scene
 Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
 
-# Properties
+<h3>Properties</h3>
 <table>
   <tr>
     <td width="140">
@@ -37,7 +37,7 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)">Follow</a>
       </h3>
       <p>
-        Defines how the <code>Camera2D</code> should follow.
+        Defines how the <code>Camera3D</code> should follow.
       </p>
     </td>
   </tr>
@@ -67,8 +67,48 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Tween-(2D-&-3D)">Tween</a>
       </h3>
       <p>
-        Tweak how the <code>Camera2D</code> tweens to this camera once becoming active.
+        Tweak how the <code>Camera3D</code> tweens to this camera once becoming active.
       </p>
     </tr>
   </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+        <td width="1200">
+            <h4><code>PhantomCameraHost</code> get_pcam_host_owner ()</code></h4>
+            <blockquote><b>Example:</b> pcam.get_pcam_host_owner()</blockquote>
+            <p>Gets the current PhantomCameraHost this PhantomCamera3D is assigned to.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> is_active ()</code></h4>
+            <blockquote><b>Example:</b> pcam.is_active()</blockquote>
+            <p>Gets current active state of the PhantomCamera3D.</p>
+            <p>If it returns true, it means the PhantomCamera3D is what the Camera3D is currently following.</p>
+        </td>
+      </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_tween_on_load (bool value)</code></h4>
+            <blockquote><b>Example:</b> pcam.tween_onload(false)</blockquote>
+            <p>Enables or disables the Tween on Load. </p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> is_tween_on_load ()</code></h4>
+            <blockquote><b>Example:</b> pcam.is_tween_on_load()</blockquote>
+            <p>Gets the current Tween On Load value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>string</code> get_inactive_update_mode ()</code></h4>
+            <blockquote><b>Example:</b> pcam.get_inactive_update_mode()</blockquote>
+            <p>Returns Interactive Update Mode property name.</p>
+        </td>
+    </tr>
 </table>
