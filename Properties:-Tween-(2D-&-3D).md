@@ -19,6 +19,31 @@
     By default, it'll linearly ease from one to another, but can be changed to many other types.
 </p>
 
+<h2>Resource</h2>
+<h3>Methods</h3>
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>void</code> set_tween_resource (PhantomCameraTween resource)</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.set_tween_resource(resource)</blockquote>
+      <p>Assigns a new PhantomCameraTween resource to the <code>PhantomCamera</code>.</p>
+    </td>
+  </tr>
+<tr>
+    <td width="1200">
+      <h4>
+        <code>PhantomCameraTween</code> set_tween_resource ()</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.get_tween_resource()</blockquote>
+      <p>Gets the PhantomCameraTween resource assigned to the <code>PhantomCamera</code>.</p>
+      <p>Returns null if there's nothing assigned to it.</p>
+    </td>
+  </tr>
+</table>
+
+<hr>
 
 <h2>Duration</h2>
 <p>
@@ -37,6 +62,35 @@
       </p>
       <p>
         For an instant switch between <code>PhantomCameras</code> apply a value of 0.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>void</code> set_tween_duration (float duration)</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.set_tween_duration(4.2)</blockquote>
+      <p>
+        Assigns a new Tween Duration value. The duration value is in seconds.
+      </p>
+      <p>
+        Note: This will override and make the Tween Resource unique to this <code>PhantomCamera</code>.
+      </p>
+    </td>
+  </tr>
+<tr>
+    <td width="1200">
+      <h4>
+        <code>float</code> get_tween_duration ()</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.get_tween_duration()</blockquote>
+      <p>
+         Gets the current Tween Duration value. The duration value is in seconds.
       </p>
     </td>
   </tr>
@@ -117,6 +171,35 @@
   </tr>
 </table>
 
+<h3>Methods</h3>
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>void</code> set_tween_transition (Constants.TweenTransitions TransitionType)</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.set_tween_transition(pcam.Constants.TweenTransitions.QUART)</blockquote>
+      <p>
+        Assigns a new Tween Transition value.
+      </p>
+      <p>
+        Note: This will override and make the Tween Resource unique to this <code>PhantomCamera</code>.
+      </p>
+    </td>
+  </tr>
+<tr>
+    <td width="1200">
+      <h4>
+        <code>int</code> get_tween_transition ()</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.get_tween_transition()</blockquote>
+      <p>
+         Gets the current Tween Transition value.
+      </p>
+    </td>
+  </tr>
+</table>
+
 <hr>
 
 <h2> Ease</h2>
@@ -156,6 +239,35 @@
   <tr>
     <td>
       EaseOutIn = <code>3</code>
+    </td>
+  </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>void</code> set_tween_ease (Constants.TweenEases EaseType)</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.set_tween_ease(pcam.Constants.TweenEases.EASE_OUT)</blockquote>
+      <p>
+        Assigns a new Tween Ease value.
+      </p>
+      <p>
+        Note: This will override and make the Tween Resource unique to this <code>PhantomCamera</code>.
+      </p>
+    </td>
+  </tr>
+<tr>
+    <td width="1200">
+      <h4>
+        <code>int</code> get_tween_ease ()</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.get_tween_ease()</blockquote>
+      <p>
+         Gets the current Tween Ease value.
+      </p>
     </td>
   </tr>
 </table>
