@@ -79,15 +79,15 @@ Can be found in: `res://addons/phantom_camera/examples/3DExampleScene.tscn`
         <td width="1200">
             <h4><code>PhantomCameraHost</code> get_pcam_host_owner ()</code></h4>
             <blockquote><b>Example:</b> pcam.get_pcam_host_owner()</blockquote>
-            <p>Gets the current PhantomCameraHost this PhantomCamera3D is assigned to.</p>
+            <p>Gets the current <code>PhantomCameraHost</code> this <code>PhantomCamera3D</code> is assigned to.</p>
         </td>
     </tr>
     <tr>
         <td width="1200">
             <h4><code>bool</code> is_active ()</code></h4>
             <blockquote><b>Example:</b> pcam.is_active()</blockquote>
-            <p>Gets current active state of the PhantomCamera3D.</p>
-            <p>If it returns true, it means the PhantomCamera3D is what the Camera3D is currently following.</p>
+            <p>Gets current active state of the <code>PhantomCamera3D</code>.</p>
+            <p>If it returns true, it means the <code>PhantomCamera3D</code> is what the <code>Camera3D</code> is currently following.</p>
         </td>
       </tr>
     <tr>
