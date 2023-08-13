@@ -23,3 +23,25 @@
     </td>
   </tr>
 </table>
+
+### Methods
+<table>
+  <tr>
+    <td width="1200">
+      <h4>
+        <code>void</code> set_zoom (Vector2 zoom)</code>
+      </h4>
+      <blockquote><b>Example:</b> pcam.set_priority(zoom)</blockquote>
+      <p>Assigns new Zoom value.</p>
+    </td>
+  </tr>
+    <tr>
+        <td width="1200">
+          <h4>
+            <code>Vector2</code> get_zoom ()</code>
+          </h4>
+          <blockquote><b>Example:</b> pcam.get_zoom()</blockquote>
+          <p>Gets current Zoom value.</p>
+        </td>
+      </tr>
+</table>
