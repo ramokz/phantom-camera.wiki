@@ -42,7 +42,7 @@ It defines which <code>PhantomCamera</code> (<code>pcam</code>), a scene's <code
           <h4>
             <code>int</code> get_priority ()</code>
           </h4>
-          <blockquote><b>Example:</b> pcam.set_priority(value)</blockquote>
+          <blockquote><b>Example:</b> pcam.get_priority()</blockquote>
           <p>
             Gets current Priority value.
           </p>
