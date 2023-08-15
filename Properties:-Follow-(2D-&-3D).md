@@ -5,7 +5,7 @@
 <h2>Follow Mode</h2>
 
 <p>
-    Enables the <code>PhantomCamera</code> to follow the location of either a one or many targets.
+    Enables the <code>PhantomCamera</code> to follow the location of either one or many targets.
 </p>
 
 <h3>Properties</h3>
@@ -71,6 +71,16 @@
       </td>
       <td>
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#path">Path</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#framed">
+          <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/444f220190ae3b86c5f57d1a2b5706a4dcc69b12/.github/assets/icons/Follow-Framed.svg"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#path">Framed</a>
       </td>
     </tr>
 </table>
@@ -148,6 +158,105 @@ Mimics the positional movement of the target.
       </p>
     </td>
   </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node2D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node2D</code> as the Follow Target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node3D</code> as the Follow Target.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Node2D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node2D</code> target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Node3D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node3D</code> target.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+    </tr>
 </table>
 
 <hr/>
@@ -237,6 +346,118 @@ Mimics the positional movement of the target.
       </p>
     </td>
   </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node2D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node2D</code> as the Follow Target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node3D</code> as the Follow Target.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Node2D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node2D</code> target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Node3D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node3D</code> target.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector2</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector3</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector2</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Vector3</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
 </table>
 
 <hr/>
@@ -414,6 +635,275 @@ Mimics the positional movement of the target.
   </tr>
 </table>
 
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector2</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector3</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector2</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Vector3</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <p>Equivalent of this in 2D is defined in the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Zoom-(2D)#--------void-set_zoom-vector2-zoom------">set_zoom</a></p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_distance (<code>float</code> distance)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_distance(distance)</blockquote>
+            <p>Assigns a new Follow Distance value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <p>Equivalent of this in 2D is defined in the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Zoom-(2D)#------------vector2-get_zoom-----------">get_zoom</a></p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_follow_distance ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_distance()</blockquote>
+            <p>Gets Follow Distance value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> append_follow_group_node (<code>Node2D</code> node)</h4>
+            <blockquote><b>Example:</b> pcam.append_follow_group_node(node)</blockquote>
+            <p>Adds a single <code>Node2D</code> to Follow Group array.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> append_follow_group_node (<code>Node3D</code> node)</h4>
+            <blockquote><b>Example:</b> pcam.append_follow_group_node(node)</blockquote>
+            <p>Adds a single <code>Node3D</code> to Follow Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> append_array_follow_group_nodes (<code>Array[Node2D]</code> nodes)</h4>
+            <blockquote><b>Example:</b> pcam.append_array_follow_group_nodes(nodes)</blockquote>
+            <p>Adds an Array of type <code>Node2D</code> to Follow Group array.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> append_array_follow_group_nodes (<code>Array[Node3D]</code> nodes)</h4>
+            <blockquote><b>Example:</b> pcam.append_array_follow_group_nodes(nodes)</blockquote>
+            <p>Adds an Array of type <code>Node3D</code> to Follow Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> erase_follow_group_node (<code>Node2D</code> node)</h4>
+            <blockquote><b>Example:</b> pcam.erase_follow_group_node(node)</blockquote>
+            <p>Removes <code>Node2D</code> from Follow Group array.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> erase_follow_group_node (<code>Node3D</code> node)</h4>
+            <blockquote><b>Example:</b> pcam.erase_follow_group_node(node)</blockquote>
+            <p>Removes <code>Node3D</code> from Follow Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Array[Node2D]</code> get_follow_group_nodes ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_group_nodes()</blockquote>
+            <p>Gets all <code>Node2D</code> from Follow Group array.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Array[Node3D]</code> get_follow_group_nodes ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_group_nodes()</blockquote>
+            <p>Gets all <code>Node3D</code> from Follow Group array.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_auto_zoom (<code>bool</code> is_auto_zoom)</h4>
+            <blockquote><b>Example:</b> pcam.set_auto_zoom(is_auto_zoom)</blockquote>
+            <p>Enables or disables <code>Auto zoom</code> when using <code>Group Follow</code>.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_auto_follow_distance (<code>bool</code> is_auto_distance)</h4>
+            <blockquote><b>Example:</b> pcam.set_auto_follow_distance(is_auto_distance)</blockquote>
+            <p>Enables or disables <code>Auto Follow Distance</code> when using <code>Group Follow</code>.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_auto_zoom ()</h4>
+            <blockquote><b>Example:</b> pcam.get_auto_zoom()</blockquote>
+            <p>Gets <code>Auto Zoom</code> state.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_auto_follow_distance ()</h4>
+            <blockquote><b>Example:</b> pcam.get_auto_follow_distance()</blockquote>
+            <p>Gets Auto Distance state.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_min_auto_zoom (<code>float</code> min_zoom)</h4>
+            <blockquote><b>Example:</b> pcam.set_auto_zoom(min_zoom)</blockquote>
+            <p>Assigns new <code>Min Auto Zoom</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_min_auto_follow_distance (<code>float</code> min_distance)</h4>
+            <blockquote><b>Example:</b> pcam.set_min_auto_follow_distance(min_distance)</blockquote>
+            <p>Assigns new <code>Min Auto Distance</code> value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_min_auto_zoom ()</h4>
+            <blockquote><b>Example:</b> pcam.get_auto_zoom()</blockquote>
+            <p>Gets <code>Min Auto Zoom</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_min_auto_follow_distance ()</h4>
+            <blockquote><b>Example:</b> pcam.get_min_auto_follow_distance()</blockquote>
+            <p>Gets <code>Min Auto Distance</code> value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_max_auto_zoom (<code>float</code> max_zoom)</h4>
+            <blockquote><b>Example:</b> pcam.set_max_auto_zoom(max_zoom)</blockquote>
+            <p>Assigns new <code>Max Auto Zoom</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_max_auto_follow_distance (<code>float</code> max_distance)</h4>
+            <blockquote><b>Example:</b> pcam.set_max_auto_follow_distance(max_distance)</blockquote>
+            <p>Assigns new <code>Max Auto Distance</code> value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_max_auto_zoom ()</h4>
+            <blockquote><b>Example:</b> pcam.get_max_auto_zoom()</blockquote>
+            <p>Gets <code>Max Auto Zoom</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_max_auto_follow_distance ()</h4>
+            <blockquote><b>Example:</b> pcam.get_min_auto_follow_distance()</blockquote>
+            <p>Gets <code>Min Follow Distance</code> value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_zoom_auto_margin (<code>Vector4</code> auto_margin)</h4>
+            <blockquote><b>Example:</b> pcam.set_zoom_auto_margin(auto_margin)</blockquote>
+            <p>Assigns new <code>Zoom Auto Margin</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_auto_follow_distance_divisor (<code>float</code> distance_divisor)</h4>
+            <blockquote><b>Example:</b> pcam.get_auto_follow_distance_divisor(distance_divisor)</blockquote>
+            <p>Assigns new <code>Auto Follow Distance Divisor</code> value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_zoom_auto_margin ()</h4>
+            <blockquote><b>Example:</b> pcam.get_zoom_auto_margin()</blockquote>
+            <p>Gets <code>Zoom Auto Margin</code> value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_auto_follow_distance_divisor ()</h4>
+            <blockquote><b>Example:</b> pcam.get_auto_follow_distance_divisor()</blockquote>
+            <p>Gets <code>Auto Follow Divisor</code> value.</p>
+        </td>
+    </tr>
+</table>
+
 <hr/>
 
 <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Follow-Path.svg"/>
@@ -495,4 +985,381 @@ Mimics the positional movement of the target.
       </p>
     </td>
   </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_path (<code>Path2D</code> path)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_path(path)</blockquote>
+            <p>Assigns a new <code>Path2D</code> to the Follow Path property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_path (<code>Path3D</code> path)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_path(path)</blockquote>
+            <p>Assigns a new <code>Path3D</code> to the Follow Path property.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Path2D</code> get_follow_path ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_path()</blockquote>
+            <p>Gets the current <code>Path2D</code> from the Follow Path property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Path3D</code> get_follow_path ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_path()</blockquote>
+            <p>Gets the current <code>Path3D</code> from the Follow Path property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_follow_damping_value ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_damping_value()</blockquote>
+            <p>Gets the currents Follow Damping property.</p>
+        </td>
+    </tr>
+</table>
+
+<hr/>
+
+<img src="https://raw.githubusercontent.com/ramokz/phantom-camera/444f220190ae3b86c5f57d1a2b5706a4dcc69b12/.github/assets/icons/Follow-Framed.svg"/>
+<h2>Framed</h2>
+
+<p>
+    Enables dynamic framing of a given target using dead zones. Dead zones enable the camera to remain still until the target moves far enough away from the camera's view. This is determined by the horizontal and vertical dead zone size in their respective properties within the inspector.
+</p>
+
+<h4>Previewing the Dead Zone </h4>
+<p>Open the <code>Phantom Camera</code> panel at the bottom of the editor to open the viewfinder and preview the dead zone area. <b>Note:</b> This particular approach is <u>only</u> supported in 3D scenes for now.</p>
+<p>Alternatively, enable the <code>Play Viewfinder</code> property in the inspector to show the dead zone while running the game from the editor - this property will <b><i>always</i></b> be disabled in build exports.</p>
+
+<h3>Properties</h3>
+<table>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+        <h4>
+          <code>Node2D</code> Follow Target = <code>null</code>
+        </h4>
+        <p>
+          Determines which <code>Node2D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters.
+        </p>
+    </td>
+    <td>
+      <h4>
+        <code>Node3D</code> Follow Target = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>
+        <code>Vector2</code> Target Offset = <code>Vector2(0,0)</code>
+      </h4>
+      <blockquote>
+        Requires: <code>Follow Target</code> = <code>Node2D</code>
+      </blockquote>
+      <p>
+        Offsets the targeted centre of the Rect2's bounding box.
+      </p>
+    </td>
+    <td valign="top">
+      <h4>
+        <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
+      </h4>
+      <blockquote>
+        Requires: <code>Follow Target</code> = <code>Node3D</code>
+      </blockquote>
+      <p>
+        Offsets the targeted centre of the AABB's bounding box.
+      </p>
+    </td>
+  </tr>
+    <tr>
+        <td valign="top">
+          <h4>
+            <code>Vector2</code> Target Offset = <code>Vector2(0,0)</code>
+          </h4>
+          <blockquote>
+            Requires: <code>Follow Target</code> = <code>Node2D</code>
+          </blockquote>
+          <p>
+            Offsets the targeted centre of the Rect2's bounding box.
+          </p>
+        </td>
+        <td valign="top">
+          <h4>
+            <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
+          </h4>
+          <blockquote>
+            Requires: <code>Follow Target</code> = <code>Node3D</code>
+          </blockquote>
+          <p>
+            Offsets the targeted centre of the AABB's bounding box.
+          </p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" valign="top">
+            <h4>
+                <code>float</code> Dead Zone Horizontal = <code>0</code>
+            </h4>
+            <p>Defines the horizontal dead zone area. While the target is within it, the camera will not move in the horizontal axis. If the targeted node tries to exit the horizontal bounds, the camera will follow the target horizontally to keep it within bounds.</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" valign="top">
+            <h4>
+                <code>float</code> Dead Zone Vertical = <code>0</code>
+            </h4>
+            <p>Defines the vertical dead zone area. While the target is within it, the camera will not move in the vertical axis. If the targeted node tries to exit the vertical bounds, the camera will follow vertically to keep it within bounds.</p>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" valign="top">
+          <h4>
+            <code>bool</code> Play Viewfinder = <code>false</code>
+          </h4>
+          <p>
+            Shows viewfinder, and dead zones, when running the project from the editor.
+          </p>
+            <p>
+                This will <b><i>always</i></b> be disabled in build exports.
+            </p>
+        </td>
+    </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/dea63fd6136e716f5840fde05fe5db4bcd1aae2b/.github/assets/PhantomCamera2D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera2D</b>
+    </td>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node2D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node2D</code> as the Follow Target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node3D</code> as the Follow Target.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Node2D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node2D</code> target.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Node3D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node3D</code> target.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector2</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector3</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector2</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector2</code> for the Follow Target Offset property.</p>
+        </td>
+        <td width="1200">
+            <h4><code>Vector3</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+     <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <p>Equivalent of this in 2D is defined in the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Zoom-(2D)#--------void-set_zoom-vector2-zoom------">set_zoom</a></p>
+        </td>
+        <td width="1200">
+            <h4><code>void</code> set_follow_distance (<code>float</code> distance)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_distance(distance)</blockquote>
+            <p>Assigns a new Follow Distance value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <p>Equivalent of this in 2D is defined in the <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Zoom-(2D)#------------vector2-get_zoom-----------">get_zoom</a></p>
+        </td>
+        <td width="1200">
+            <h4><code>float</code> get_follow_distance ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_distance()</blockquote>
+            <p>Gets Follow Distance value.</p>
+        </td>
+    </tr>
 </table>
