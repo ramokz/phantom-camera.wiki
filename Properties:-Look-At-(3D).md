@@ -97,6 +97,19 @@ The simplest of the available options. Effectively copies the rotational value o
   </tr>
 </table>
 
+<h3>Methods</h3>
+<table>
+    <tr>
+        <td width="1200">
+            <h4><code>int</code> get_look_at_mode ()</h4>
+            <blockquote><b>Example:</b> pcam.get_look_at_mode()</blockquote>
+            <p>Gets Look At Mode. Value is based on LookAtMode enum.
+            <br/>
+            <b>Note:</b> To set a new Look At Mode, a separate PhantomCamera3D should be used.</p>
+        </td>
+    </tr>
+</table>
+
 <hr>
 
 <img src="https://github.com/ramokz/phantom-camera/blob/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/icons/Icon-Look-At-Simple.svg" height="128"/>
@@ -104,9 +117,6 @@ The simplest of the available options. Effectively copies the rotational value o
 <p>
 Similar to `Mimic`, but allows for offsetting the position that is being looked at.
 </p>
-<a href="https://raw.githubusercontent.com/ramokz/phantom-camera/4c3fa378d380573895aed169f5e4e3cac962aad8/.github/assets/videos/3D-LookAt-Simple.mp4">
-    <b>Video Example</b>
-</a>
 
 <h3> Properties </h3>
 <table>
@@ -132,6 +142,49 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
   </tr>
 </table>
 
+<h3>Methods</h3>
+<table>
+    <tr>
+        <td width="1200">
+            <h4><code>int</code> get_look_at_mode ()</h4>
+            <blockquote><b>Example:</b> pcam.get_look_at_mode()</blockquote>
+            <p>Gets Look At Mode. Value is based on LookAtMode enum.
+            <br/>
+            <b>Note:</b> To set a new Look At Mode, a separate PhantomCamera3D should be used.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_look_at_target (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node3D</code> as the Look At Target.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>any</code> get_look_at_target ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node3D</code> target. If there's no target assigned it will return <code>null</code>.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_look_at_target_offset (<code>Vector3</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_look_at_target_offset(target)</blockquote>
+            <p>Assigns a new <code>Vector3</code> to the Look At Target Offset value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector3</code> get_look_at_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_look_at_target_offset()</blockquote>
+            <p>Gets the current Look At Target Offset value.</p>
+        </td>
+    </tr>
+</table>
+
 <hr>
 
 
@@ -140,12 +193,8 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
 <h2>Group</h2>
 
 <p>
-    Allows for multiple targets to be looked at. The camera will look at the averaged, or the centre, of the assigned targets' Vector3 coordinate.
+    Allows for multiple targets to be looked at. The camera will look at the centre of the assigned targets' <code>Vector3</code> coordinate.
 </p>
-
-<a href="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/videos/3D-LookAt-Group.mp4">
-    <b>Video Example</b>
-</a>
 
 <h3> Properties </h3>
 <table>
@@ -159,4 +208,46 @@ Similar to `Mimic`, but allows for offsetting the position that is being looked 
       </p>
     </td>
   </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+        <td width="1200">
+            <h4><code>int</code> get_look_at_mode ()</h4>
+            <blockquote><b>Example:</b> pcam.get_look_at_mode()</blockquote>
+            <p>Gets Look At Mode. Value is based on LookAtMode enum.
+            <br/>
+            <b>Note:</b> To set a new Look At Mode, a separate PhantomCamera3D should be used.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> append_look_at_group_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.append_look_at_group_node(target)</blockquote>
+            <p>Appends <code>Node3D</code> to Look At Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> append_look_at_group_node_array (<code>Array[Node3D]</code> nodes)</h4>
+            <blockquote><b>Example:</b> pcam.append_look_at_group_node_array(nodes)</blockquote>
+            <p>Appends array of type <code>Node3D</code> to Look At Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> erase_look_at_group_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.erase_look_at_group_node(target)</blockquote>
+            <p>Removes <code>Node3D</code> from Look At Group array.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Array[Node3D]</code> get_look_at_group_nodes ()</h4>
+            <blockquote><b>Example:</b> pcam.get_look_at_group_nodes()</blockquote>
+            <p>Gets all the <code>Node3D</code> nodes in Look At Group array. </p>
+        </td>
+    </tr>
 </table>
