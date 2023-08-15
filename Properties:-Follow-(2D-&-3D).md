@@ -768,13 +768,13 @@ Mimics the positional movement of the target.
     </tr>
     <tr>
         <td width="1200">
-            <h4><code>void</code> append_array_follow_group_nodes (<code>Array[Node2D]</code> nodes)</h4>
-            <blockquote><b>Example:</b> pcam.append_array_follow_group_nodes(nodes)</blockquote>
+            <h4><code>void</code> append_follow_group_node_array (<code>Array[Node2D]</code> nodes)</h4>
+            <blockquote><b>Example:</b> pcam.append_follow_group_node_array(nodes)</blockquote>
             <p>Adds an Array of type <code>Node2D</code> to Follow Group array.</p>
         </td>
         <td width="1200">
-            <h4><code>void</code> append_array_follow_group_nodes (<code>Array[Node3D]</code> nodes)</h4>
-            <blockquote><b>Example:</b> pcam.append_array_follow_group_nodes(nodes)</blockquote>
+            <h4><code>void</code> append_follow_group_node_array (<code>Array[Node3D]</code> nodes)</h4>
+            <blockquote><b>Example:</b> pcam.append_follow_group_node_array(nodes)</blockquote>
             <p>Adds an Array of type <code>Node3D</code> to Follow Group array.</p>
         </td>
     </tr>
