@@ -80,7 +80,7 @@
         </a>
       </td>
       <td>
-        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#path">Framed</a>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#framed">Framed</a>
       </td>
     </tr>
 </table>
