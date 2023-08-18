@@ -1097,7 +1097,7 @@ Mimics the positional movement of the target.
 
 <h4>Previewing the Dead Zone </h4>
 <p>Open the <code>Phantom Camera</code> panel at the bottom of the editor to open the viewfinder and preview the dead zone area. <b>Note:</b> This particular approach is <u>only</u> supported in 3D scenes for now.</p>
-<p>Alternatively, enable the <code>Play Viewfinder</code> property in the inspector to show the dead zone while running the game from the editor - this property will <b><i>always</i></b> be disabled in build exports.</p>
+<p>Alternatively, enable the <code>Play Viewfinder</code> property in the inspector to show the dead zone while running the game from the editor - this property, and thus dead zone visibility, will <b><i>always</i></b> be disabled in build exports.</p>
 
 <h3>Properties</h3>
 <table>
@@ -1222,10 +1222,10 @@ Mimics the positional movement of the target.
             <code>bool</code> Play Viewfinder = <code>false</code>
           </h4>
           <p>
-            Shows viewfinder, and dead zones, when running the project from the editor.
+            Enables the dead zones to be visible when running the game from the editor.
           </p>
             <p>
-                This will <b><i>always</i></b> be disabled in build exports.
+                Dead zones will <b><i>never</i></b> be visible in build exports.
             </p>
         </td>
     </tr>
