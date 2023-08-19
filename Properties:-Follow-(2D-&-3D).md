@@ -1099,6 +1099,9 @@ Mimics the positional movement of the target.
 <p>Open the <code>Phantom Camera</code> panel at the bottom of the editor to open the viewfinder and preview the dead zone area. <b>Note:</b> This particular approach is <u>only</u> supported in 3D scenes for now.</p>
 <p>Alternatively, enable the <code>Play Viewfinder</code> property in the inspector to show the dead zone while running the game from the editor - this property, and thus dead zone visibility, will <b><i>always</i></b> be disabled in build exports.</p>
 
+<h5>Sturrying movement</h5>
+<p>If stuttery movement occurs, and you're using a high refresh rate monitor, try setting the value of <code>Physics Ticks per Second</code> inside <code>Project Settings</code> -> <code>Physics</code> -> <code>Common</code> to match the monitor's.
+
 <h3>Properties</h3>
 <table>
   <tr>
