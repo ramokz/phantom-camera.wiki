@@ -85,4 +85,4 @@ At this point, the `Camera2D`/`Camera3D` will follow the `PhantomCamera` based o
 
 This is also how to tween, or interpolate, between different PhantomCameras. See the [Tween page](https://github.com/ramokz/phantom-camera/wiki/Properties:-Tween-(2D-&-3D)) for more on this.
 
-<img width="1384" alt="Priority-Overview" src="https://github.com/ramokz/phantom-camera/assets/5159399/9e79c504-84de-41c4-b852-fd60dc00a6d7">
+<img width="1384" alt="Priority-Overview" src="https://github.com/ramokz/phantom-camera/assets/5159399/311bfb60-524d-44dc-afec-0f3c675b496b">
