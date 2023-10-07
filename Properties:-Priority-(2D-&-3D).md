@@ -11,6 +11,11 @@ It defines which <code>PhantomCamera</code> (<code>pcam</code>), a scene's <code
   Changing <code>Priority</code> will send an event to the scene's <code>pcam_host</code>, which will then determine whether if the <code>Priority</code> value is greater than <i><u>or</u></i> equal to the currently highest <code>pcam</code>'s in the scene and reattach the <code>Camera2D</code>/<code>Camera3D</code> accordingly.
 </p>
 
+<img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Priority-Override.svg" height="64">
+<h2>Priority Override</h2>
+<p>To quickly preview a PhantomCamera without adjusting its <code>Priority</code>, there is an optional <code>Priority Override</code> property that allows the selected PhantomCamera to ignore its <code>Priority</code> and become the active one.</p>
+<p><b>Note:</b> This is only enabled within the editor to be used with the <a href="https://github.com/ramokz/phantom-camera/wiki/Viewfinder">Viewfinder</a>, and will be disabled when running the game.</p>
+
 ### Properties
 <table>
   <tr>
