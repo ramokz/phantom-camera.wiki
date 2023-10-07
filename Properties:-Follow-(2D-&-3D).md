@@ -83,6 +83,16 @@
         <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#framed">Framed</a>
       </td>
     </tr>
+    <tr>
+      <td width="140"align="center" valign="center">
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#third-person">
+          <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Follow-Third-Person.svg"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/ramokz/phantom-camera/wiki/Properties:-Follow-(2D-&-3D)#third-person">Third Person</a>
+      </td>
+    </tr>
 </table>
 
 <hr/>
@@ -1099,9 +1109,6 @@ Mimics the positional movement of the target.
 <p>Open the <code>Phantom Camera</code> panel at the bottom of the editor to open the viewfinder and preview the dead zone area. <b>Note:</b> This particular approach is <u>only</u> supported in 3D scenes for now.</p>
 <p>Alternatively, enable the <code>Play Viewfinder</code> property in the inspector to show the dead zone while running the game from the editor - this property, and thus dead zone visibility, will <b><i>always</i></b> be disabled in build exports.</p>
 
-<h5>Movement Stutter</h5>
-<p>If stuttery movement occurs, and you're using a high refresh rate monitor, try setting the value of <code>Physics Ticks per Second</code> inside <code>Project Settings</code> -> <code>Physics</code> -> <code>Common</code> to match the monitor's.
-
 <h3>Properties</h3>
 <table>
   <tr>
@@ -1179,30 +1186,6 @@ Mimics the positional movement of the target.
       </p>
     </td>
   </tr>
-    <tr>
-        <td valign="top">
-          <h4>
-            <code>Vector2</code> Target Offset = <code>Vector2(0,0)</code>
-          </h4>
-          <blockquote>
-            Requires: <code>Follow Target</code> = <code>Node2D</code>
-          </blockquote>
-          <p>
-            Offsets the targeted centre of the Rect2's bounding box.
-          </p>
-        </td>
-        <td valign="top">
-          <h4>
-            <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
-          </h4>
-          <blockquote>
-            Requires: <code>Follow Target</code> = <code>Node3D</code>
-          </blockquote>
-          <p>
-            Offsets the targeted centre of the AABB's bounding box.
-          </p>
-        </td>
-    </tr>
     <tr>
         <td colspan="2" valign="top">
             <h4>
@@ -1363,6 +1346,276 @@ Mimics the positional movement of the target.
             <h4><code>float</code> get_follow_distance ()</h4>
             <blockquote><b>Example:</b> pcam.get_follow_distance()</blockquote>
             <p>Gets Follow Distance value.</p>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<img src="https://raw.githubusercontent.com/ramokz/phantom-camera/main/.github/assets/icons/Follow-Third-Person.svg"/>
+<h2>Third Person</h2>
+<p>
+As the name implies, this mode is meant to be used for third person camera experiences.
+It works by applying a <code>SpringArm3D</code>, where the properties, such as <code>Collison Mask</code>, <code>Spring Length</code> and <code>Margin</code>, can be controlled from the <code>PhantomCamera3D</code>.
+<br>
+Controlling the orbital rotation relies on setter functions, found on this page.
+A working example can be found in <code>3DFollowThirdPersonExampleScene.tscn</code> inside <code>addon/</code>.
+</p>
+
+
+<h3>Properties</h3>
+<table>
+  <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>bool</code> Damping = <code>false</code>
+        </h4>
+        <p>
+          Enables damping follow movement, which leads to heavier / slower camera follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <h4>
+          <code>float</code> Damping Value = <code>10</code>
+        </h4>
+        <blockquote>Requires: <code>Damping</code> = <code>true</code> </blockquote>
+        <p>
+          Defines the weight of the damping movement. Lower values lead to slower / heavier follow movement.
+        </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h4>
+        <code>Node3D</code> Follow Target = <code>null</code>
+      </h4>
+      <p>
+        Determines which <code>Node3D</code> should be followed. The camera will follow the position of the <code>Follow Target</code> based on the <code>Follow Mode</code> and its parameters. 
+      </p>
+    </td>
+  </tr>
+    <tr>
+        <td valign="top">
+        <h4>
+            <code>Vector3</code> Target Offset = <code>Vector3(0,0,0)</code>
+        </h4>
+        <blockquote>
+            Requires: <code>Follow Target</code> = <code>Node3D</code>
+        </blockquote>
+        <p>
+            Offsets the targeted centre of the AABB's bounding box.
+        </p>
+        </td>
+    </tr>
+    <tr>
+        <td valign="top">
+        <h4>
+            <code>float</code> Spring Length = <code>1.0</code>
+        </h4>
+        <p>
+            Defines the <code>SpringArm3D</code> node's length.  
+        </p>
+        </td>
+    </tr>
+    <tr>
+        <td valign="top">
+        <h4>
+            <code>int</code> Collision Mask = <code>1</code>
+        </h4>
+        <p>
+            Defines the <code>SpringArm3D</code> node's Collision Mask. 
+        </p>
+        </td>
+    </tr>
+    <tr>
+        <td valign="top">
+        <h4>
+            <code>Shape3D</code> Shape = <code>null</code>
+        </h4>
+        <p>
+            Defines the <code>SpringArm3D</code> node's Shape3D.
+        </p>
+        </td>
+    </tr>
+    <tr>
+        <td valign="top">
+        <h4>
+            <code>float</code> Margin = <code>0.01</code>
+        </h4>
+        <p>
+            Defines the <code>SpringArm3D</code> node's Margin. 
+        </p>
+        </td>
+    </tr>
+</table>
+
+<h3>Methods</h3>
+<table>
+    <tr>
+    <td align="center" valign="top" width="1200">
+      <img src="https://raw.githubusercontent.com/ramokz/phantom-camera/e0452e8c681ea51f9e678c903ad162a12037aa14/.github/assets/PhantomCamera3D.svg" width="32" height="32"/>
+      <br/>
+      <b>PhantomCamera3D</b>
+    </td>
+    </tr>
+    <tr>
+        <td width="1200" colspan="2">
+          <h4><code>int</code> get_follow_mode ()</code></h4>
+          <blockquote><b>Example:</b> pcam.get_follow_mode()</blockquote>
+            <p>Gets the current follow mode as an enum int based on <code>Constants.FOLLOW_MODE</code> enum.</p>
+            <p>Note: Setting Follow Mode purposely not added. A separate <code>PhantomCamera</code> should be used instead.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_node (<code>Node3D</code> target)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_node(target)</blockquote>
+            <p>Assigns a new <code>Node3D</code> as the Follow Target.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Node3D</code> get_follow_target_node ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_node()</blockquote>
+            <p>Gets the current <code>Node3D</code> target.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_target_offset (<code>Vector3</code> offset)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_target_offset(offset)</blockquote>
+            <p>Assigns a new <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector3</code> get_follow_target_offset ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_target_offset()</blockquote>
+            <p>Gets the current <code>Vector3</code> for the Follow Target Offset property.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_has_damping (<code>bool</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_has_damping(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>bool</code> get_follow_has_damping ()</h4>
+            <blockquote><b>Example:</b> pcam.get_follow_has_damping()</blockquote>
+            <p>Assigns new Damping value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_follow_damping_value (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_follow_damping_value(value)</blockquote>
+            <p>Enables or disables Follow Damping.</p>
+        </td>
+    </tr>
+     <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_third_person_rotation (<code>Vector3</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_third_person_rotation(value)</blockquote>
+            <p>Assigns new rotation (in radians) value to SpringArm for Third Person Follow mode.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector3</code> get_third_person_rotation ()</h4>
+            <blockquote><b>Example:</b> pcam.get_third_person_rotation()</blockquote>
+            <p>Gets the rotation value (in radians) from the SpringArm for Third Person Follow mode.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_third_person_rotation_degrees (<code>Vector3</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_third_person_rotation_degrees(value)</blockquote>
+            <p>Assigns new rotation (in degrees) value to SpringArm for Third Person Follow mode.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Vector3</code> get_third_person_rotation_degrees ()</h4>
+            <blockquote><b>Example:</b> pcam.get_third_person_rotation_degrees()</blockquote>
+            <p>Gets the rotation value (in degrees) from the SpringArm for Third Person Follow mode.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_spring_arm_spring_length (<code>float</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_spring_arm_spring_length(value)</blockquote>
+            <p>Assigns a new Third Person SpringArm3D Length value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>float</code> get_spring_arm_spring_length ()</h4>
+            <blockquote><b>Example:</b> pcam.get_spring_arm_spring_length()</blockquote>
+            <p>Gets Third Person SpringArm3D Length value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_spring_arm_collision_mask (<code>int</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_spring_arm_collision_mask(value)</blockquote>
+            <p>Assigns a new Third Person SpringArm3D Collision Mask value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>int</code> get_spring_arm_collision_mask ()</h4>
+            <blockquote><b>Example:</b> pcam.get_spring_arm_collision_mask()</blockquote>
+            <p>Gets Third Person SpringArm3D Collision Mask value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_spring_arm_shape (<code>Shape3D</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_spring_arm_shape(value)</blockquote>
+            <p>Assigns a new Third Person SpringArm3D Shape value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Shape3D</code> get_spring_arm_shape ()</h4>
+            <blockquote><b>Example:</b> pcam.get_spring_arm_shape()</blockquote>
+            <p>Gets Third Person SpringArm3D Shape value.</p>
+        </td>
+    </tr>
+    <tr><td colspan="2">&nbsp;</td></tr>
+    <tr>
+        <td width="1200">
+            <h4><code>void</code> set_spring_arm_margin (<code>Margin</code> value)</h4>
+            <blockquote><b>Example:</b> pcam.set_spring_arm_margin(value)</blockquote>
+            <p>Assigns a new Third Person SpringArm3D Margin value.</p>
+        </td>
+    </tr>
+    <tr>
+        <td width="1200">
+            <h4><code>Shape3D</code> get_spring_arm_margin ()</h4>
+            <blockquote><b>Example:</b> pcam.get_spring_arm_margin()</blockquote>
+            <p>Gets Third Person SpringArm3D Margin value.</p>
         </td>
     </tr>
 </table>
